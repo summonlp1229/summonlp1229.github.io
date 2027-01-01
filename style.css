@@ -1,0 +1,35 @@
+@font-face{font-family:Anuphan;font-weight:400;src:url(anuphan-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Anuphan;font-weight:600;src:url(anuphan-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Anuphan;font-weight:400;src:url(anuphan-thai-400-normal.woff2) format("woff2");unicode-range:U+0E01-0E5B,U+200C-200D,U+25CC}
+@font-face{font-family:Anuphan;font-weight:600;src:url(anuphan-thai-600-normal.woff2) format("woff2");unicode-range:U+0E01-0E5B,U+200C-200D,U+25CC}
+*{box-sizing:border-box}
+body{margin:0;background:#F1F4EE;color:#17231C;font:400 18px/1.65 Anuphan,sans-serif}
+a{color:#1F5B3A}
+a:focus-visible{outline:3px solid #D97400;outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{background:#1F5B3A;color:#fff}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center;padding-top:48px}
+.brand{display:flex;align-items:center;gap:14px;font-size:28px;font-weight:600;color:#fff;text-decoration:none}
+.brand img{width:64px;height:64px}
+.brand i{font-style:normal;color:#F6B73C}
+h1{font-size:clamp(36px,6vw,60px);line-height:1.2;font-weight:600;margin:28px 0 16px}
+.hero p{font-size:20px;color:#D5E5DA;margin:0 0 48px;max-width:30em}
+.shot{display:block;width:280px;max-width:100%;height:auto;border-radius:28px 28px 0 0;margin:0 auto}
+.crop{height:470px;overflow:hidden;align-self:end}
+.row{display:grid;grid-template-columns:1fr 280px;gap:56px;align-items:center;padding:56px 0;border-bottom:1px solid #D9E0D5}
+.row .shot{border-radius:24px;border:1px solid #D9E0D5}
+.row h2,.doc h2{font-size:28px;line-height:1.3;font-weight:600;margin:0 0 10px}
+.row p{margin:0;max-width:34em}
+.more{padding:56px 0;max-width:42em}
+.more h2{font-size:28px;font-weight:600;margin:0 0 10px}
+.more li{margin:8px 0}
+ul{padding-left:22px}
+.bar{padding-top:20px;padding-bottom:20px}
+.doc{max-width:760px;padding-top:40px;padding-bottom:64px}
+.doc h1{font-size:36px;margin:0 0 6px}
+.doc h2{font-size:22px;margin:32px 0 6px}
+.doc p,.doc ul{margin:0 0 10px}
+.date{color:#4E5E54}
+footer{padding:28px 0 48px;border-top:1px solid #D9E0D5;font-size:16px}
+footer a{margin-right:22px}
+@media(max-width:760px){.hero,.row{grid-template-columns:1fr;gap:28px}.hero{padding-top:28px}.crop{height:380px}.hero p{margin-bottom:12px}.row{padding:40px 0}}

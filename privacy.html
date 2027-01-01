@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>นโยบายความเป็นส่วนตัว Cal2day</title>
+<meta name="description" content="Cal2day ใช้ข้อมูลอะไร เก็บไว้ที่ไหน และส่งไปที่ใด">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap bar"><a class="brand" href="index.html"><img src="icon.svg" alt=""><span>Cal<i>2</i>day</span></a></div></header>
+<main class="wrap doc"><h1>นโยบายความเป็นส่วนตัว</h1><p class="date">มีผลตั้งแต่ 1 มกราคม 2570 <a href="#en">Read in English</a></p>
+<p>Cal2day ไม่มีเซิร์ฟเวอร์ของตัวเอง ผู้พัฒนาไม่ได้รับและมองไม่เห็นข้อมูลของคุณ</p>
+<h2>ข้อมูลที่เก็บในมือถือ</h2><p>บันทึกมื้ออาหาร น้ำหนัก เป้าหมาย ข้อมูลร่างกายที่คุณกรอก ชื่อ สิ่งที่แพ้หรือไม่กิน คำแนะนำจากโค้ช และข้อมูลจากนาฬิกาถ้าเชื่อมไว้ แอปไม่เก็บรูปอาหาร ส่วน API key เก็บแบบเข้ารหัสในเครื่องเท่านั้น</p>
+<h2>ข้อมูลที่ส่งให้ AI</h2><p>แอปส่งข้อมูลไปยังบริการ AI ที่คุณเลือก คือ Google Gemini หรือ Anthropic Claude ด้วย API key ของคุณเอง เฉพาะตอนที่คุณสั่ง</p><ul><li>ประเมินอาหาร ส่งรูปหรือข้อความบอกชื่ออาหาร</li><li>แนะนำเมนู ส่งแคลอรี่และสารอาหารที่เหลือ กับสิ่งที่แพ้หรือไม่กิน และชื่อเมนูที่เสนอไปแล้ว</li><li>โค้ช ส่งเป้าหมายกับตัวเลขสรุปการกิน น้ำหนักที่เปลี่ยน และการออกกำลังกาย ไม่ส่งชื่อ</li></ul><p>ผู้ให้บริการ AI จัดการข้อมูลตามนโยบายของเขา ซึ่งอาจต่างกันระหว่างแบบฟรีกับแบบเสียเงิน</p>
+<h2>ข้อมูลจากบัญชี Google</h2><p>ใช้เฉพาะเมื่อคุณกดเชื่อมบัญชี แอปขอสิทธิ์ drive.appdata ซึ่งเข้าถึงได้แค่พื้นที่ซ่อนของแอปใน Google Drive มองไม่เห็นไฟล์อื่น</p><ul><li>เขียนและอ่านไฟล์สำรองของแอป เพื่อสำรองและกู้ข้อมูล เก็บไว้ไม่เกิน 3 ชุดล่าสุด</li><li>อ่านอีเมลของบัญชี เพื่อแสดงในแอปว่าสำรองไว้กับบัญชีไหน อีเมลเก็บในมือถือเท่านั้น</li></ul><p>ข้อมูลในไฟล์สำรองก็คือข้อมูลที่เก็บในมือถือข้างต้น ยกเว้น API key ไม่ส่งข้อมูลที่ได้จาก Google ให้ใคร ยกเว้นข้อมูลที่คุณสั่งส่งให้ AI ตามหัวข้อก่อนหน้า ไม่ใช้ทำโฆษณา ไม่ขาย และไม่ใช้ฝึก AI</p><p>การใช้ข้อมูลที่ได้รับจาก Google API เป็นไปตาม <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a> รวมถึงข้อกำหนด Limited Use</p>
+<h2>ข้อมูลสุขภาพจาก Health Connect</h2><p>ถ้าคุณอนุญาต แอปจะอ่านก้าว พลังงานที่ใช้ การออกกำลังกาย และน้ำหนัก เพื่อแสดงพลังงานที่ใช้และแคลอรี่ที่กินได้อีก อ่านอย่างเดียว ไม่แก้ไข ไม่ใช้ทำโฆษณา และไม่ขาย</p>
+<h2>ลบข้อมูลและยกเลิกสิทธิ์</h2><ul><li>ลบไฟล์สำรอง ไปที่ เมนู บัญชี Google แล้วแตะ ลบข้อมูลสำรองบน Google</li><li>ยกเลิกสิทธิ์ Google ได้ที่ <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a></li><li>ยกเลิกสิทธิ์ข้อมูลสุขภาพได้ในการตั้งค่า Health Connect</li><li>ลบข้อมูลในมือถือ ถอนการติดตั้งแอป</li></ul>
+<h2>ความปลอดภัย</h2><p>ข้อมูลที่ส่งออกจากแอปเข้ารหัสระหว่างทางด้วย HTTPS ถ้าเครือข่ายหาเซิร์ฟเวอร์ไม่เจอ แอปจะถามที่อยู่จากบริการ DNS ของ Google หรือ Cloudflare โดยส่งแค่ชื่อเซิร์ฟเวอร์</p>
+<h2>การเปลี่ยนแปลงและการติดต่อ</h2><p>ถ้านโยบายเปลี่ยน จะแก้ที่หน้านี้พร้อมวันที่ใหม่ สอบถามได้ที่ <a href="mailto:summonlp@gmail.com">summonlp@gmail.com</a></p>
+<section lang="en" id="en"><h1 style="margin-top:56px">Privacy Policy</h1><p class="date">Effective 1 January 2027</p>
+<p>Cal2day has no server of its own. The developer does not receive and cannot see your data.</p>
+<h2>Stored on your phone</h2><p>Meal logs, weight, goals, the body details you enter, your name, foods you avoid, coach advice, and watch data if connected. Food photos are not kept. Your API key is encrypted and stays on the phone.</p>
+<h2>Sent to AI services</h2><p>Only when you ask, the app sends data to the AI service you chose (Google Gemini or Anthropic Claude) using your own API key: a food photo or description for an estimate; remaining calories and nutrients, foods you avoid and menus already suggested for menu ideas; your goal and summary numbers about eating, weight change and exercise for coaching. Your name is not sent. Those providers handle data under their own policies.</p>
+<h2>Google user data</h2><p>If you connect a Google account, the app requests the drive.appdata scope, which reaches only the app's own hidden folder in your Google Drive.</p><ul><li>It writes and reads its backup file, to back up and restore your log. At most the 3 latest copies are kept.</li><li>It reads your account email address, to show which account holds the backup. The address stays on your phone.</li></ul><p>The backup holds the data listed under "Stored on your phone" except your API key. Google user data is not shared with anyone, except the data you ask the app to send to an AI service as described above. It is not sold, used for ads, or used to train AI models.</p><p>Cal2day's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<h2>Health Connect data</h2><p>With your permission the app reads steps, active calories, exercise and weight to show energy used and calories left. It never writes, sells, or uses this data for ads.</p>
+<h2>Deleting data and removing access</h2><ul><li>Delete backups in the app: Menu, Google account, delete backup.</li><li>Remove Google access at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li><li>Remove health access in Health Connect settings.</li><li>Uninstall the app to delete data on the phone.</li></ul>
+<h2>Security and contact</h2><p>Data leaving the app is encrypted in transit with HTTPS. If your network cannot find a server, the app asks Google or Cloudflare DNS for its address, sending only the server name. Changes to this policy are posted here with a new date. Contact: <a href="mailto:summonlp@gmail.com">summonlp@gmail.com</a></p></section></main>
+<footer class="wrap"><a href="index.html">หน้าแรก</a><a href="privacy.html">นโยบายความเป็นส่วนตัว (Privacy Policy)</a><a href="terms.html">ข้อกำหนดการใช้งาน (Terms)</a><a href="mailto:summonlp@gmail.com">summonlp@gmail.com</a></footer>
+</body>
+</html>
